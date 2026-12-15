@@ -103,4 +103,4 @@ MIT — see [LICENSE](LICENSE).
 
 ## Author
 
-Krrish — [github.com/codewithkrrish](https://github.com/codewithkrrish) · [instagram.com/krrishx.ai](https://www.instagram.com/krrishx.ai)
+Krrish — [github.com/codewithkrrish](https://github.com/codewithkrrish) · [instagram.com/espreesio](https://www.instagram.com/espreesio)
